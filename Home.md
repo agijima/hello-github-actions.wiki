@@ -1,1 +1,2 @@
-Welcome to the hello-github-actions wiki!
+# Welcome to the hello-github-actions wiki!
+
